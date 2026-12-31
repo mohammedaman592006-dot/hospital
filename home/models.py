@@ -30,7 +30,7 @@ class Booking(models.Model):
     p_email = models.EmailField()
     doc_name = models.ForeignKey(Doctors, on_delete=models.CASCADE)
     booking_date = models.DateField()
-    booking_on = models.DateField(auto_now_add=True)
+    booked_on = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
         return self.p_name

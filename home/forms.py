@@ -15,3 +15,12 @@ class Bookingform(forms.ModelForm):
         widgets = {
             'booking_date': DateInput(),
         }
+
+        labels = {
+            'p_name': 'Patient Name',
+            'p_phone': 'Patient phone',
+            'p_email': 'Patient email',
+            'doc_name': 'Doctor Name',
+            'booking_date': 'Booking Date',
+            
+        }

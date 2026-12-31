@@ -5,4 +5,15 @@ from .models import Department, Doctors, Booking
 
 admin.site.register(Department)
 admin.site.register(Doctors)
-admin.site.register(Booking)
+
+class BookingAdmin(admin.ModelAdmin):
+    list_display = (
+        'id',
+        'p_name',
+        'p_phone',
+        'doc_name',
+        'booking_date',
+        'booked_on',
+    )
+
+admin.site.register(Booking, BookingAdmin)
