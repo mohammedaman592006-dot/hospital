@@ -17,7 +17,8 @@ def booking(request):
 
         if form.is_valid():
             form.save()
-            return redirect('booking')
+            return render(request, 'confirmation.html')
+        
 
     else:
         form = Bookingform()
